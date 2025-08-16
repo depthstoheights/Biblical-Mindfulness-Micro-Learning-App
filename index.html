@@ -1,0 +1,1576 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Devotion Moments - Depths to Heights</title>
+    <link rel="manifest" href="data:application/json;base64,eyJuYW1lIjoiRGFpbHkgRGV2b3Rpb24gTW9tZW50cyAtIERlcHRocyB0byBIZWlnaHRzIiwic2hvcnRfbmFtZSI6IkRldm90aW9uIE1vbWVudHMiLCJzdGFydF91cmwiOiIuIiwiZGlzcGxheSI6InN0YW5kYWxvbmUiLCJiYWNrZ3JvdW5kX2NvbG9yIjoiI2Y0ZjdmYSIsInRoZW1lX2NvbG9yIjoiIzY2N2VlYSIsImljb25zIjpbeyJzcmMiOiJkYXRhOmltYWdlL3N2Zyt4bWw7YmFzZTY0LFBITjJaeUIzYVdSMGFEMGlNVEk0SWlCb1pXbG5hSFE5SWpFeU9DSWlJSFpwWlhkQ2IzZzlJakFnTUNBeE1qZ2dNVEk0SWlCNGJXeHVjejBpYUhSMGNEb3ZMM2QzZHk1M015NXZjbWN2TWpBd01DOXpkbWNpUGdvOFkybHlZMnhsSUdONFBTSTJOQ0lnWTNrOUlqWTRJaUJ5UFNJeU5DSWdabWxzYkQwaUl6WTJOMlZsWVNJdlBnbzhkR1Y0ZENBNGF6STJnSWlCNGVUMGlOemNpSUhSbGVIUXRZVzVqYUc5eVBTSnRhV1JrYkdVaUlHWnZiblF0YzJsNlpUMGlNVFlpSUdacGJHdzlJaU5tWm1aaVptWWlQand2ZEdWNGRENDhMM04yWno0PSIsInNpemVzIjoiMTI4eDEyOCIsInR5cGUiOiJpbWFnZS9zdmcreG1sIn1dfQ==">
+    <style>
+        :root {
+            --primary-color: #667eea;
+            --secondary-color: #764ba2;
+            --accent-color: #4ecdc4;
+            --success-color: #27ae60;
+            --warning-color: #f39c12;
+            --text-color: #2c3e50;
+            --light-text: #7f8c8d;
+            --background: #f4f7fa;
+            --white: #ffffff;
+            --shadow: 0 4px 20px rgba(0,0,0,0.08);
+            --border-radius: 12px;
+            --transition: all 0.25s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+            min-height: 100vh;
+            color: var(--text-color);
+            line-height: 1.6;
+            font-size: 16px;
+        }
+
+        body.dyslexia-friendly {
+            font-family: 'Arial', sans-serif;
+            letter-spacing: 0.12em;
+            word-spacing: 0.16em;
+            line-height: 1.8;
+        }
+
+        body.high-contrast {
+            --primary-color: #4a4a8a;
+            --secondary-color: #5a5a9a;
+            --text-color: #000000;
+            --background: #ffffff;
+            --white: #f0f0f0;
+        }
+
+        body.large-text { font-size: 20px; }
+        body.extra-large-text { font-size: 24px; }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            color: white;
+            position: relative;
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+            animation: fadeInUp 0.8s ease-out;
+        }
+
+        .header p {
+            font-size: 1.2rem;
+            opacity: 0.95;
+            animation: fadeInUp 0.8s ease-out 0.2s both;
+            margin-bottom: 15px;
+        }
+
+        .daily-verse {
+            background: rgba(255,255,255,0.15);
+            backdrop-filter: blur(10px);
+            border-radius: var(--border-radius);
+            padding: 20px;
+            margin: 20px 0;
+            border-left: 4px solid white;
+            animation: fadeInUp 0.8s ease-out 0.4s both;
+            text-align: center;
+        }
+
+        .verse-text {
+            font-style: italic;
+            font-size: 1.1rem;
+            margin-bottom: 8px;
+            color: white;
+        }
+
+        .verse-ref {
+            font-weight: bold;
+            font-size: 0.9rem;
+            color: rgba(255,255,255,0.9);
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .accessibility-bar {
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            border-radius: var(--border-radius);
+            padding: 15px;
+            margin-bottom: 20px;
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .accessibility-btn {
+            background: rgba(255,255,255,0.2);
+            border: none;
+            color: white;
+            padding: 8px 12px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 0.9rem;
+            transition: var(--transition);
+        }
+
+        .accessibility-btn:hover {
+            background: rgba(255,255,255,0.3);
+            transform: translateY(-1px);
+        }
+
+        .accessibility-btn.active {
+            background: var(--accent-color);
+        }
+
+        .progress-dashboard {
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            border-radius: var(--border-radius);
+            padding: 25px;
+            margin-bottom: 25px;
+            color: white;
+        }
+
+        .progress-title {
+            font-size: 1.3rem;
+            margin-bottom: 20px;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .stat-card {
+            background: rgba(255,255,255,0.2);
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 2rem;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .stat-label {
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+
+        .streak-indicator {
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+            margin: 15px 0;
+        }
+
+        .streak-day {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.3);
+            transition: var(--transition);
+        }
+
+        .streak-day.completed {
+            background: var(--accent-color);
+            box-shadow: 0 0 10px rgba(78, 205, 196, 0.5);
+        }
+
+        .streak-day.today {
+            background: var(--warning-color);
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+        }
+
+        .badges-section {
+            margin-top: 20px;
+        }
+
+        .badges-grid {
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .badge {
+            background: rgba(255,255,255,0.2);
+            padding: 8px 12px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            border: 2px solid transparent;
+            transition: var(--transition);
+        }
+
+        .badge.earned {
+            background: var(--success-color);
+            border-color: var(--success-color);
+            box-shadow: 0 2px 10px rgba(39, 174, 96, 0.3);
+        }
+
+        .practice-selector {
+            background: var(--white);
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+            margin-bottom: 25px;
+            overflow: hidden;
+        }
+
+        .selector-header {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+
+        .practice-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            padding: 25px;
+        }
+
+        .practice-card {
+            background: var(--background);
+            border-radius: var(--border-radius);
+            padding: 20px;
+            text-align: center;
+            cursor: pointer;
+            transition: var(--transition);
+            border: 3px solid transparent;
+        }
+
+        .practice-card:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow);
+        }
+
+        .practice-card.selected {
+            border-color: var(--primary-color);
+            background: rgba(102, 126, 234, 0.1);
+        }
+
+        .practice-icon {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        .practice-title {
+            font-size: 1.2rem;
+            font-weight: bold;
+            margin-bottom: 8px;
+            color: var(--text-color);
+        }
+
+        .practice-subtitle {
+            color: var(--light-text);
+            font-size: 0.9rem;
+            margin-bottom: 15px;
+        }
+
+        .practice-time {
+            background: var(--primary-color);
+            color: white;
+            padding: 5px 10px;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            font-weight: bold;
+        }
+
+        .exercise-modal {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.8);
+            backdrop-filter: blur(5px);
+            z-index: 1000;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .exercise-modal.show {
+            display: flex;
+            animation: modalFadeIn 0.3s ease-out;
+        }
+
+        @keyframes modalFadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .exercise-content {
+            background: white;
+            border-radius: var(--border-radius);
+            max-width: 600px;
+            width: 100%;
+            max-height: 90vh;
+            overflow-y: auto;
+            position: relative;
+            animation: modalSlideIn 0.3s ease-out;
+        }
+
+        @keyframes modalSlideIn {
+            from { transform: scale(0.9) translateY(50px); opacity: 0; }
+            to { transform: scale(1) translateY(0); opacity: 1; }
+        }
+
+        .exercise-header {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            padding: 25px;
+            text-align: center;
+            position: relative;
+        }
+
+        .close-btn {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: rgba(255,255,255,0.2);
+            border: none;
+            color: white;
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            cursor: pointer;
+            font-size: 1.2rem;
+            transition: var(--transition);
+        }
+
+        .close-btn:hover {
+            background: rgba(255,255,255,0.3);
+            transform: scale(1.1);
+        }
+
+        .exercise-body {
+            padding: 30px;
+        }
+
+        .timer-circle {
+            width: 120px;
+            height: 120px;
+            border: 6px solid var(--background);
+            border-radius: 50%;
+            margin: 20px auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            background: linear-gradient(135deg, rgba(102, 126, 234, 0.1), rgba(118, 75, 162, 0.1));
+        }
+
+        .timer-circle.active {
+            border-color: var(--primary-color);
+            animation: timerPulse 2s infinite;
+        }
+
+        @keyframes timerPulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        .timer-text {
+            font-size: 2rem;
+            font-weight: bold;
+            color: var(--primary-color);
+        }
+
+        .exercise-instruction {
+            text-align: center;
+            font-size: 1.1rem;
+            margin: 20px 0;
+            color: var(--text-color);
+            line-height: 1.8;
+        }
+
+        .verse-display {
+            background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+            padding: 25px;
+            border-radius: var(--border-radius);
+            margin: 20px 0;
+            text-align: center;
+            border-left: 4px solid var(--primary-color);
+        }
+
+        .verse-display .verse-text {
+            font-size: 1.2rem;
+            font-style: italic;
+            color: var(--text-color);
+            margin-bottom: 15px;
+            line-height: 1.7;
+        }
+
+        .verse-display .verse-ref {
+            font-weight: bold;
+            color: var(--primary-color);
+        }
+
+        .action-button {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: var(--border-radius);
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: var(--transition);
+            width: 100%;
+            margin: 20px 0;
+        }
+
+        .action-button:hover:not(:disabled) {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+        }
+
+        .action-button:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+
+        .completion-celebration {
+            text-align: center;
+            padding: 30px;
+            background: linear-gradient(135deg, #d4edda, #c3e6cb);
+            border-radius: var(--border-radius);
+            margin: 20px 0;
+            display: none;
+        }
+
+        .completion-celebration.show {
+            display: block;
+            animation: celebrationPop 0.6s ease-out;
+        }
+
+        @keyframes celebrationPop {
+            0% { transform: scale(0.8); opacity: 0; }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); opacity: 1; }
+        }
+
+        .celebration-icon {
+            font-size: 3rem;
+            margin-bottom: 15px;
+        }
+
+        .reflection-input {
+            width: 100%;
+            min-height: 100px;
+            padding: 15px;
+            border: 2px solid var(--background);
+            border-radius: var(--border-radius);
+            font-family: inherit;
+            font-size: 1rem;
+            resize: vertical;
+            transition: var(--transition);
+        }
+
+        .reflection-input:focus {
+            outline: none;
+            border-color: var(--primary-color);
+            box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+        }
+
+        .weekly-insight {
+            background: var(--white);
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+            margin-bottom: 25px;
+            overflow: hidden;
+            display: none;
+        }
+
+        .weekly-insight.show {
+            display: block;
+            animation: slideIn 0.6s ease-out;
+        }
+
+        @keyframes slideIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .insight-header {
+            background: linear-gradient(135deg, var(--accent-color), #48cae4);
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .insight-content {
+            padding: 25px;
+        }
+
+        .growth-milestone {
+            background: linear-gradient(135deg, #fff3cd, #ffeaa7);
+            border: 2px solid var(--warning-color);
+            border-radius: var(--border-radius);
+            padding: 20px;
+            margin: 20px 0;
+            text-align: center;
+        }
+
+        .milestone-title {
+            color: #856404;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .share-buttons {
+            text-align: center;
+            margin: 30px 0;
+        }
+
+        .share-btn {
+            background: var(--accent-color);
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 8px;
+            cursor: pointer;
+            margin: 5px;
+            transition: var(--transition);
+            font-weight: bold;
+        }
+
+        .share-btn:hover {
+            transform: translateY(-2px);
+            opacity: 0.9;
+        }
+
+        .footer {
+            text-align: center;
+            color: white;
+            margin-top: 50px;
+            padding: 30px;
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            border-radius: var(--border-radius);
+            line-height: 1.8;
+        }
+
+        .footer a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .footer a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 768px) {
+            .container { padding: 15px; }
+            .header h1 { font-size: 2rem; }
+            .practice-grid { grid-template-columns: 1fr; }
+            .stats-grid { grid-template-columns: repeat(2, 1fr); }
+        }
+
+        .hidden { display: none; }
+
+        button:focus, .practice-card:focus {
+            outline: 3px solid var(--accent-color);
+            outline-offset: 2px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>🌅 Daily Devotion Moments</h1>
+            <p>2-minute biblical mindfulness practices for busy professionals</p>
+            
+            <div class="daily-verse" id="dailyVerse">
+                <div class="verse-text">
+                    "Be still, and know that I am God."
+                </div>
+                <div class="verse-ref">— Psalm 46:10</div>
+            </div>
+        </header>
+
+        <div class="accessibility-bar">
+            <button class="accessibility-btn" onclick="toggleDyslexiaFont()" id="dyslexiaBtn">
+                📖 Dyslexia-Friendly
+            </button>
+            <button class="accessibility-btn" onclick="toggleHighContrast()" id="contrastBtn">
+                🎨 High Contrast
+            </button>
+            <button class="accessibility-btn" onclick="increaseTextSize()" id="textSizeBtn">
+                🔍 Text Size: Normal
+            </button>
+        </div>
+
+        <div class="progress-dashboard">
+            <div class="progress-title">Your Spiritual Journey</div>
+            
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number" id="currentStreak">0</div>
+                    <div class="stat-label">Day Streak</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" id="totalDays">0</div>
+                    <div class="stat-label">Total Days</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" id="minutesPrayed">0</div>
+                    <div class="stat-label">Minutes in Prayer</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" id="versesReflected">0</div>
+                    <div class="stat-label">Verses Reflected</div>
+                </div>
+            </div>
+
+            <div class="streak-indicator" id="streakIndicator">
+                <!-- Streak days will be populated by JavaScript -->
+            </div>
+
+            <div class="badges-section">
+                <div class="badges-grid" id="badgesGrid">
+                    <div class="badge" id="badge-first-day">First Step 🌱</div>
+                    <div class="badge" id="badge-week-warrior">Week Warrior 🗡️</div>
+                    <div class="badge" id="badge-prayer-champion">Prayer Champion 🙏</div>
+                    <div class="badge" id="badge-scripture-seeker">Scripture Seeker 📖</div>
+                    <div class="badge" id="badge-gratitude-heart">Grateful Heart 💚</div>
+                    <div class="badge" id="badge-meditation-master">Meditation Master 🧘</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="weekly-insight" id="weeklyInsight">
+            <div class="insight-header">
+                <h3>📊 This Week's Spiritual Growth Insight</h3>
+            </div>
+            <div class="insight-content" id="insightContent">
+                <!-- Weekly insights will be populated by JavaScript -->
+            </div>
+        </div>
+
+        <div class="practice-selector">
+            <div class="selector-header">
+                <h2>Choose Your 2-Minute Practice</h2>
+                <p>Select a biblical mindfulness exercise for today</p>
+            </div>
+            
+            <div class="practice-grid">
+                <div class="practice-card" data-practice="meditation" onclick="selectPractice('meditation')">
+                    <span class="practice-icon">🧘</span>
+                    <div class="practice-title">Scripture Meditation</div>
+                    <div class="practice-subtitle">Deep reflection on God's Word</div>
+                    <div class="practice-time">2 minutes</div>
+                </div>
+                
+                <div class="practice-card" data-practice="gratitude" onclick="selectPractice('gratitude')">
+                    <span class="practice-icon">🙏</span>
+                    <div class="practice-title">Gratitude Prayer</div>
+                    <div class="practice-subtitle">Thanksgiving and appreciation</div>
+                    <div class="practice-time">2 minutes</div>
+                </div>
+                
+                <div class="practice-card" data-practice="reflection" onclick="selectPractice('reflection')">
+                    <span class="practice-icon">💭</span>
+                    <div class="practice-title">Daily Reflection</div>
+                    <div class="practice-subtitle">Examine your heart and day</div>
+                    <div class="practice-time">2 minutes</div>
+                </div>
+                
+                <div class="practice-card" data-practice="breath-prayer" onclick="selectPractice('breath-prayer')">
+                    <span class="practice-icon">🫁</span>
+                    <div class="practice-title">Breath Prayer</div>
+                    <div class="practice-subtitle">Rhythmic prayer with breathing</div>
+                    <div class="practice-time">2 minutes</div>
+                </div>
+                
+                <div class="practice-card" data-practice="centering" onclick="selectPractice('centering')">
+                    <span class="practice-icon">🎯</span>
+                    <div class="practice-title">Centering Prayer</div>
+                    <div class="practice-subtitle">Quiet communion with God</div>
+                    <div class="practice-time">2 minutes</div>
+                </div>
+                
+                <div class="practice-card" data-practice="loving-kindness" onclick="selectPractice('loving-kindness')">
+                    <span class="practice-icon">💚</span>
+                    <div class="practice-title">Loving Kindness</div>
+                    <div class="practice-subtitle">Prayers for others and self</div>
+                    <div class="practice-time">2 minutes</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="growth-milestone" id="growthMilestone" style="display: none;">
+            <div class="milestone-title">🎉 Spiritual Growth Milestone Reached!</div>
+            <div id="milestoneText">You've completed 7 days of consistent practice!</div>
+        </div>
+
+        <div class="share-buttons">
+            <button class="share-btn" onclick="shareProgress()">📤 Share Your Journey</button>
+            <button class="share-btn" onclick="inviteFriend()">👥 Invite a Friend</button>
+        </div>
+
+        <footer class="footer">
+            <p><strong>Free to use.</strong> If this encouraged you, feel free to <a href="https://www.paypal.com/donate/?hosted_button_id=8GRE7B8C3TP2U" target="_blank">buy me a coffee</a>.</p>
+            <br>
+            <p><strong>Depths to Heights</strong></p>
+            <p><a href="https://depthstoheights.org" target="_blank">depthstoheights.org</a></p>
+            <p><a href="mailto:depthstoheights@gmail.com">depthstoheights@gmail.com</a></p>
+            <p><strong>Made by Justin</strong></p>
+        </footer>
+    </div>
+
+    <!-- Exercise Modal -->
+    <div class="exercise-modal" id="exerciseModal">
+        <div class="exercise-content">
+            <div class="exercise-header">
+                <button class="close-btn" onclick="closeExercise()" aria-label="Close exercise">&times;</button>
+                <h2 id="exerciseTitle">Practice</h2>
+                <p id="exerciseSubtitle">Take a moment with God</p>
+            </div>
+            <div class="exercise-body" id="exerciseBody">
+                <!-- Exercise content will be dynamically loaded -->
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let currentPractice = null;
+        let exerciseTimer = null;
+        let exerciseStartTime = null;
+        let textSizeLevel = 0;
+        let userData = JSON.parse(localStorage.getItem('devotionMomentsData') || '{}');
+
+        // Initialize user data structure
+        if (!userData.streak) userData.streak = 0;
+        if (!userData.totalDays) userData.totalDays = 0;
+        if (!userData.minutesPrayed) userData.minutesPrayed = 0;
+        if (!userData.versesReflected) userData.versesReflected = 0;
+        if (!userData.lastPracticeDate) userData.lastPracticeDate = null;
+        if (!userData.streakDates) userData.streakDates = [];
+        if (!userData.badges) userData.badges = [];
+        if (!userData.practiceHistory) userData.practiceHistory = [];
+
+        // Daily verses for rotation
+        const dailyVerses = [
+            { text: "Be still, and know that I am God.", ref: "Psalm 46:10" },
+            { text: "The Lord your God is with you, the Mighty Warrior who saves.", ref: "Zephaniah 3:17" },
+            { text: "Cast all your anxiety on him because he cares for you.", ref: "1 Peter 5:7" },
+            { text: "Trust in the Lord with all your heart and lean not on your own understanding.", ref: "Proverbs 3:5" },
+            { text: "Come to me, all you who are weary and burdened, and I will give you rest.", ref: "Matthew 11:28" },
+            { text: "The peace of God, which transcends all understanding, will guard your hearts and your minds.", ref: "Philippians 4:7" },
+            { text: "For I know the plans I have for you, declares the Lord, plans to prosper you and not to harm you.", ref: "Jeremiah 29:11" }
+        ];
+
+        // Practice content database
+        const practiceContent = {
+            meditation: {
+                title: "Scripture Meditation",
+                subtitle: "Deep reflection on God's Word",
+                verses: [
+                    { text: "The Lord is my shepherd, I lack nothing. He makes me lie down in green pastures, he leads me beside quiet waters, he refreshes my soul.", ref: "Psalm 23:1-3", focus: "God's provision and rest" },
+                    { text: "Therefore do not worry about tomorrow, for tomorrow will worry about itself. Each day has enough trouble of its own.", ref: "Matthew 6:34", focus: "Present moment awareness" },
+                    { text: "In quietness and trust is your strength.", ref: "Isaiah 30:15", focus: "Finding strength in stillness" }
+                ],
+                instructions: [
+                    "Read the verse slowly three times",
+                    "Close your eyes and repeat key words",
+                    "Listen for God's voice in the silence",
+                    "Let the truth sink into your heart"
+                ]
+            },
+            gratitude: {
+                title: "Gratitude Prayer",
+                subtitle: "Thanksgiving and appreciation",
+                prompts: [
+                    "Thank God for His faithfulness in your life",
+                    "Name three specific blessings from today",
+                    "Appreciate the people God has placed around you",
+                    "Give thanks for challenges that have grown you",
+                    "Acknowledge God's presence in ordinary moments"
+                ]
+            },
+            reflection: {
+                title: "Daily Reflection",
+                subtitle: "Examine your heart and day",
+                questions: [
+                    "Where did I see God at work today?",
+                    "What challenged me spiritually?",
+                    "How did I show love to others?",
+                    "What am I learning about myself?",
+                    "Where do I need God's grace and forgiveness?"
+                ]
+            },
+            "breath-prayer": {
+                title: "Breath Prayer",
+                subtitle: "Rhythmic prayer with breathing",
+                phrases: [
+                    { inhale: "Lord Jesus Christ", exhale: "have mercy on me" },
+                    { inhale: "Be still", exhale: "and know that I am God" },
+                    { inhale: "The Lord is my shepherd", exhale: "I shall not want" },
+                    { inhale: "Come Holy Spirit", exhale: "fill my heart" }
+                ]
+            },
+            centering: {
+                title: "Centering Prayer",
+                subtitle: "Quiet communion with God",
+                instructions: [
+                    "Choose a sacred word (Jesus, Peace, Love, Abba)",
+                    "Sit quietly and introduce your sacred word",
+                    "When thoughts arise, gently return to your word",
+                    "Rest in God's presence beyond words"
+                ]
+            },
+            "loving-kindness": {
+                title: "Loving Kindness Prayer",
+                subtitle: "Prayers for others and self",
+                sequence: [
+                    "Pray for yourself: 'May I know God's love and peace'",
+                    "Pray for loved ones: 'May they experience God's blessings'",
+                    "Pray for neutral people: 'May they find hope in God'",
+                    "Pray for difficult people: 'May God's love transform them'",
+                    "Pray for the world: 'May Your kingdom come, Your will be done'"
+                ]
+            }
+        };
+
+        function initializeApp() {
+            loadAccessibilityPreferences();
+            updateProgressDisplay();
+            updateStreakIndicator();
+            updateBadges();
+            setDailyVerse();
+            checkForWeeklyInsight();
+            checkForMilestones();
+        }
+
+        function setDailyVerse() {
+            const today = new Date();
+            const dayOfYear = Math.floor((today - new Date(today.getFullYear(), 0, 0)) / 86400000);
+            const verseIndex = dayOfYear % dailyVerses.length;
+            const todaysVerse = dailyVerses[verseIndex];
+            
+            document.querySelector('#dailyVerse .verse-text').textContent = `"${todaysVerse.text}"`;
+            document.querySelector('#dailyVerse .verse-ref').textContent = `— ${todaysVerse.ref}`;
+        }
+
+        function selectPractice(practiceType) {
+            // Remove previous selection
+            document.querySelectorAll('.practice-card').forEach(card => {
+                card.classList.remove('selected');
+            });
+            
+            // Select current practice
+            document.querySelector(`[data-practice="${practiceType}"]`).classList.add('selected');
+            currentPractice = practiceType;
+            
+            // Start the practice after a brief pause
+            setTimeout(() => {
+                startPractice(practiceType);
+            }, 500);
+        }
+
+        function startPractice(practiceType) {
+            const practice = practiceContent[practiceType];
+            document.getElementById('exerciseTitle').textContent = practice.title;
+            document.getElementById('exerciseSubtitle').textContent = practice.subtitle;
+            
+            exerciseStartTime = Date.now();
+            
+            switch (practiceType) {
+                case 'meditation':
+                    startMeditation(practice);
+                    break;
+                case 'gratitude':
+                    startGratitude(practice);
+                    break;
+                case 'reflection':
+                    startReflection(practice);
+                    break;
+                case 'breath-prayer':
+                    startBreathPrayer(practice);
+                    break;
+                case 'centering':
+                    startCentering(practice);
+                    break;
+                case 'loving-kindness':
+                    startLovingKindness(practice);
+                    break;
+            }
+            
+            document.getElementById('exerciseModal').classList.add('show');
+        }
+
+        function startMeditation(practice) {
+            const verse = practice.verses[Math.floor(Math.random() * practice.verses.length)];
+            
+            document.getElementById('exerciseBody').innerHTML = `
+                <div class="verse-display">
+                    <div class="verse-text">"${verse.text}"</div>
+                    <div class="verse-ref">— ${verse.ref}</div>
+                    <div style="margin-top: 15px; font-size: 0.9rem; color: #666; font-style: italic;">
+                        Focus: ${verse.focus}
+                    </div>
+                </div>
+                
+                <div class="timer-circle" id="timerCircle">
+                    <div class="timer-text" id="timerText">2:00</div>
+                </div>
+                
+                <div class="exercise-instruction" id="exerciseInstruction">
+                    Click "Begin Meditation" to start your 2-minute reflection
+                </div>
+                
+                <button class="action-button" onclick="startMeditationTimer()" id="actionBtn">
+                    Begin Meditation
+                </button>
+                
+                <div class="completion-celebration" id="completionSection">
+                    <div class="celebration-icon">🙏</div>
+                    <h3>Meditation Complete!</h3>
+                    <p>You've spent 2 minutes in God's presence. How do you feel?</p>
+                    <textarea class="reflection-input" placeholder="Reflect on your meditation experience..." id="reflectionInput"></textarea>
+                    <button class="action-button" onclick="completePractice()">
+                        Complete Practice
+                    </button>
+                </div>
+            `;
+        }
+
+        function startMeditationTimer() {
+            const timerCircle = document.getElementById('timerCircle');
+            const timerText = document.getElementById('timerText');
+            const instruction = document.getElementById('exerciseInstruction');
+            const actionBtn = document.getElementById('actionBtn');
+            
+            timerCircle.classList.add('active');
+            actionBtn.disabled = true;
+            actionBtn.textContent = 'Meditating...';
+            
+            let timeLeft = 120; // 2 minutes in seconds
+            
+            instruction.textContent = 'Read the verse slowly. Let each word rest in your heart. When thoughts come, gently return to the scripture.';
+            
+            exerciseTimer = setInterval(() => {
+                timeLeft--;
+                const minutes = Math.floor(timeLeft / 60);
+                const seconds = timeLeft % 60;
+                timerText.textContent = `${minutes}:${seconds.toString().padStart(2, '0')}`;
+                
+                if (timeLeft <= 0) {
+                    clearInterval(exerciseTimer);
+                    timerCircle.classList.remove('active');
+                    instruction.textContent = 'Your meditation time is complete. Take a moment to reflect on your experience.';
+                    document.getElementById('completionSection').classList.add('show');
+                }
+            }, 1000);
+        }
+
+        function startGratitude(practice) {
+            document.getElementById('exerciseBody').innerHTML = `
+                <div class="verse-display">
+                    <div class="verse-text">"Give thanks in all circumstances; for this is God's will for you in Christ Jesus."</div>
+                    <div class="verse-ref">— 1 Thessalonians 5:18</div>
+                </div>
+                
+                <div class="exercise-instruction">
+                    Take 2 minutes to thank God for His goodness. Consider each prompt below:
+                </div>
+                
+                <div style="margin: 20px 0;">
+                    ${practice.prompts.map((prompt, index) => `
+                        <div style="background: #f8f9fa; padding: 15px; margin: 10px 0; border-radius: 8px; border-left: 4px solid #667eea;">
+                            <strong>${index + 1}.</strong> ${prompt}
+                        </div>
+                    `).join('')}
+                </div>
+                
+                <div class="timer-circle" id="timerCircle">
+                    <div class="timer-text" id="timerText">2:00</div>
+                </div>
+                
+                <button class="action-button" onclick="startGratitudeTimer()" id="actionBtn">
+                    Begin Gratitude Prayer
+                </button>
+                
+                <div class="completion-celebration" id="completionSection">
+                    <div class="celebration-icon">🙏</div>
+                    <h3>Gratitude Prayer Complete!</h3>
+                    <p>What are you most grateful for right now?</p>
+                    <textarea class="reflection-input" placeholder="Write your gratitude reflections..." id="reflectionInput"></textarea>
+                    <button class="action-button" onclick="completePractice()">
+                        Complete Practice
+                    </button>
+                </div>
+            `;
+        }
+
+        function startGratitudeTimer() {
+            const timerCircle = document.getElementById('timerCircle');
+            const timerText = document.getElementById('timerText');
+            const actionBtn = document.getElementById('actionBtn');
+            
+            timerCircle.classList.add('active');
+            actionBtn.disabled = true;
+            actionBtn.textContent = 'Praying...';
+            
+            let timeLeft = 120;
+            
+            exerciseTimer = setInterval(() => {
+                timeLeft--;
+                const minutes = Math.floor(timeLeft / 60);
+                const seconds = timeLeft % 60;
+                timerText.textContent = `${minutes}:${seconds.toString().padStart(2, '0')}`;
+                
+                if (timeLeft <= 0) {
+                    clearInterval(exerciseTimer);
+                    timerCircle.classList.remove('active');
+                    document.getElementById('completionSection').classList.add('show');
+                }
+            }, 1000);
+        }
+
+        function startReflection(practice) {
+            document.getElementById('exerciseBody').innerHTML = `
+                <div class="verse-display">
+                    <div class="verse-text">"Let us examine our ways and test them, and let us return to the Lord."</div>
+                    <div class="verse-ref">— Lamentations 3:40</div>
+                </div>
+                
+                <div class="exercise-instruction">
+                    Take time to honestly examine your heart and day with these questions:
+                </div>
+                
+                <div style="margin: 20px 0;">
+                    ${practice.questions.map((question, index) => `
+                        <div style="background: #f8f9fa; padding: 15px; margin: 15px 0; border-radius: 8px; border-left: 4px solid #667eea;">
+                            <strong>${index + 1}.</strong> ${question}
+                            <textarea class="reflection-input" placeholder="Your reflection..." style="margin-top: 10px; min-height: 60px;"></textarea>
+                        </div>
+                    `).join('')}
+                </div>
+                
+                <button class="action-button" onclick="completeReflection()">
+                    Complete Reflection
+                </button>
+            `;
+        }
+
+        function completeReflection() {
+            document.getElementById('exerciseBody').innerHTML += `
+                <div class="completion-celebration show">
+                    <div class="celebration-icon">💭</div>
+                    <h3>Reflection Complete!</h3>
+                    <p>Self-examination is a gift that leads to spiritual growth.</p>
+                    <button class="action-button" onclick="completePractice()">
+                        Finish Practice
+                    </button>
+                </div>
+            `;
+        }
+
+        function startBreathPrayer(practice) {
+            const phrase = practice.phrases[Math.floor(Math.random() * practice.phrases.length)];
+            
+            document.getElementById('exerciseBody').innerHTML = `
+                <div class="verse-display">
+                    <div class="verse-text">"Then he breathed on them and said, 'Receive the Holy Spirit.'"</div>
+                    <div class="verse-ref">— John 20:22</div>
+                </div>
+                
+                <div class="exercise-instruction">
+                    Your breath prayer for today:
+                </div>
+                
+                <div style="background: #f8f9fa; padding: 25px; margin: 20px 0; border-radius: 12px; text-align: center;">
+                    <div style="font-size: 1.2rem; margin-bottom: 15px;">
+                        <strong>Breathe In:</strong> "${phrase.inhale}"
+                    </div>
+                    <div style="font-size: 1.2rem;">
+                        <strong>Breathe Out:</strong> "${phrase.exhale}"
+                    </div>
+                </div>
+                
+                <div class="timer-circle" id="timerCircle">
+                    <div class="timer-text" id="timerText">2:00</div>
+                </div>
+                
+                <div class="exercise-instruction" id="exerciseInstruction">
+                    Breathe slowly and naturally, allowing the prayer to flow with your breath.
+                </div>
+                
+                <button class="action-button" onclick="startBreathTimer()" id="actionBtn">
+                    Begin Breath Prayer
+                </button>
+                
+                <div class="completion-celebration" id="completionSection">
+                    <div class="celebration-icon">🫁</div>
+                    <h3>Breath Prayer Complete!</h3>
+                    <p>You've connected your breath with prayer to God.</p>
+                    <button class="action-button" onclick="completePractice()">
+                        Complete Practice
+                    </button>
+                </div>
+            `;
+        }
+
+        function startBreathTimer() {
+            const timerCircle = document.getElementById('timerCircle');
+            const timerText = document.getElementById('timerText');
+            const actionBtn = document.getElementById('actionBtn');
+            
+            timerCircle.classList.add('active');
+            actionBtn.disabled = true;
+            actionBtn.textContent = 'Breathing...';
+            
+            let timeLeft = 120;
+            
+            exerciseTimer = setInterval(() => {
+                timeLeft--;
+                const minutes = Math.floor(timeLeft / 60);
+                const seconds = timeLeft % 60;
+                timerText.textContent = `${minutes}:${seconds.toString().padStart(2, '0')}`;
+                
+                if (timeLeft <= 0) {
+                    clearInterval(exerciseTimer);
+                    timerCircle.classList.remove('active');
+                    document.getElementById('completionSection').classList.add('show');
+                }
+            }, 1000);
+        }
+
+        function startCentering(practice) {
+            document.getElementById('exerciseBody').innerHTML = `
+                <div class="verse-display">
+                    <div class="verse-text">"Be still before the Lord and wait patiently for him."</div>
+                    <div class="verse-ref">— Psalm 37:7</div>
+                </div>
+                
+                <div class="exercise-instruction">
+                    Centering Prayer Instructions:
+                </div>
+                
+                <div style="margin: 20px 0;">
+                    ${practice.instructions.map((instruction, index) => `
+                        <div style="background: #f8f9fa; padding: 15px; margin: 10px 0; border-radius: 8px; border-left: 4px solid #667eea;">
+                            <strong>${index + 1}.</strong> ${instruction}
+                        </div>
+                    `).join('')}
+                </div>
+                
+                <div class="timer-circle" id="timerCircle">
+                    <div class="timer-text" id="timerText">2:00</div>
+                </div>
+                
+                <button class="action-button" onclick="startCenteringTimer()" id="actionBtn">
+                    Begin Centering Prayer
+                </button>
+                
+                <div class="completion-celebration" id="completionSection">
+                    <div class="celebration-icon">🎯</div>
+                    <h3>Centering Prayer Complete!</h3>
+                    <p>You've rested in God's presence beyond words.</p>
+                    <button class="action-button" onclick="completePractice()">
+                        Complete Practice
+                    </button>
+                </div>
+            `;
+        }
+
+        function startCenteringTimer() {
+            const timerCircle = document.getElementById('timerCircle');
+            const timerText = document.getElementById('timerText');
+            const actionBtn = document.getElementById('actionBtn');
+            
+            timerCircle.classList.add('active');
+            actionBtn.disabled = true;
+            actionBtn.textContent = 'Praying...';
+            
+            let timeLeft = 120;
+            
+            exerciseTimer = setInterval(() => {
+                timeLeft--;
+                const minutes = Math.floor(timeLeft / 60);
+                const seconds = timeLeft % 60;
+                timerText.textContent = `${minutes}:${seconds.toString().padStart(2, '0')}`;
+                
+                if (timeLeft <= 0) {
+                    clearInterval(exerciseTimer);
+                    timerCircle.classList.remove('active');
+                    document.getElementById('completionSection').classList.add('show');
+                }
+            }, 1000);
+        }
+
+        function startLovingKindness(practice) {
+            document.getElementById('exerciseBody').innerHTML = `
+                <div class="verse-display">
+                    <div class="verse-text">"Love your neighbor as yourself."</div>
+                    <div class="verse-ref">— Mark 12:31</div>
+                </div>
+                
+                <div class="exercise-instruction">
+                    Loving Kindness Prayer Sequence:
+                </div>
+                
+                <div style="margin: 20px 0;">
+                    ${practice.sequence.map((step, index) => `
+                        <div style="background: #f8f9fa; padding: 15px; margin: 10px 0; border-radius: 8px; border-left: 4px solid #667eea;">
+                            <strong>${index + 1}.</strong> ${step}
+                        </div>
+                    `).join('')}
+                </div>
+                
+                <div class="timer-circle" id="timerCircle">
+                    <div class="timer-text" id="timerText">2:00</div>
+                </div>
+                
+                <button class="action-button" onclick="startLovingKindnessTimer()" id="actionBtn">
+                    Begin Loving Kindness Prayer
+                </button>
+                
+                <div class="completion-celebration" id="completionSection">
+                    <div class="celebration-icon">💚</div>
+                    <h3>Loving Kindness Prayer Complete!</h3>
+                    <p>You've extended God's love to yourself and others.</p>
+                    <button class="action-button" onclick="completePractice()">
+                        Complete Practice
+                    </button>
+                </div>
+            `;
+        }
+
+        function startLovingKindnessTimer() {
+            const timerCircle = document.getElementById('timerCircle');
+            const timerText = document.getElementById('timerText');
+            const actionBtn = document.getElementById('actionBtn');
+            
+            timerCircle.classList.add('active');
+            actionBtn.disabled = true;
+            actionBtn.textContent = 'Praying...';
+            
+            let timeLeft = 120;
+            
+            exerciseTimer = setInterval(() => {
+                timeLeft--;
+                const minutes = Math.floor(timeLeft / 60);
+                const seconds = timeLeft % 60;
+                timerText.textContent = `${minutes}:${seconds.toString().padStart(2, '0')}`;
+                
+                if (timeLeft <= 0) {
+                    clearInterval(exerciseTimer);
+                    timerCircle.classList.remove('active');
+                    document.getElementById('completionSection').classList.add('show');
+                }
+            }, 1000);
+        }
+
+        function completePractice() {
+            const practiceTime = Math.round((Date.now() - exerciseStartTime) / 1000 / 60); // minutes
+            
+            // Update user data
+            const today = new Date().toDateString();
+            if (userData.lastPracticeDate !== today) {
+                if (isConsecutiveDay(userData.lastPracticeDate)) {
+                    userData.streak++;
+                } else {
+                    userData.streak = 1;
+                }
+                userData.totalDays++;
+                userData.lastPracticeDate = today;
+                userData.streakDates.push(today);
+                
+                // Keep only last 7 days for display
+                if (userData.streakDates.length > 7) {
+                    userData.streakDates = userData.streakDates.slice(-7);
+                }
+            }
+            
+            userData.minutesPrayed += practiceTime;
+            
+            if (currentPractice === 'meditation' || currentPractice === 'reflection') {
+                userData.versesReflected++;
+            }
+            
+            // Add to practice history
+            userData.practiceHistory.push({
+                date: today,
+                practice: currentPractice,
+                minutes: practiceTime,
+                reflection: document.getElementById('reflectionInput')?.value || ''
+            });
+            
+            // Save data
+            localStorage.setItem('devotionMomentsData', JSON.stringify(userData));
+            
+            // Update displays
+            updateProgressDisplay();
+            updateStreakIndicator();
+            updateBadges();
+            checkForMilestones();
+            
+            // Close modal
+            closeExercise();
+            
+            // Show completion message
+            setTimeout(() => {
+                alert('🎉 Practice completed! Your spiritual journey continues to grow.');
+            }, 500);
+        }
+
+        function isConsecutiveDay(lastDate) {
+            if (!lastDate) return false;
+            
+            const last = new Date(lastDate);
+            const today = new Date();
+            const diffTime = Math.abs(today - last);
+            const diffDays = Math.ceil(diffTime / (1000 * 60 * 60 * 24));
+            
+            return diffDays === 1;
+        }
+
+        function updateProgressDisplay() {
+            document.getElementById('currentStreak').textContent = userData.streak || 0;
+            document.getElementById('totalDays').textContent = userData.totalDays || 0;
+            document.getElementById('minutesPrayed').textContent = userData.minutesPrayed || 0;
+            document.getElementById('versesReflected').textContent = userData.versesReflected || 0;
+        }
+
+        function updateStreakIndicator() {
+            const indicator = document.getElementById('streakIndicator');
+            const today = new Date().toDateString();
+            
+            // Create 7 days indicator
+            let html = '';
+            for (let i = 6; i >= 0; i--) {
+                const date = new Date();
+                date.setDate(date.getDate() - i);
+                const dateString = date.toDateString();
+                
+                let className = 'streak-day';
+                if (userData.streakDates && userData.streakDates.includes(dateString)) {
+                    className += ' completed';
+                }
+                if (dateString === today && !userData.streakDates.includes(dateString)) {
+                    className += ' today';
+                }
+                
+                html += `<div class="${className}" title="${date.toLocaleDateString()}"></div>`;
+            }
+            
+            indicator.innerHTML = html;
+        }
+
+        function updateBadges() {
+            const badges = [
+                { id: 'badge-first-day', requirement: userData.totalDays >= 1 },
+                { id: 'badge-week-warrior', requirement: userData.streak >= 7 },
+                { id: 'badge-prayer-champion', requirement: userData.minutesPrayed >= 30 },
+                { id: 'badge-scripture-seeker', requirement: userData.versesReflected >= 10 },
+                { id: 'badge-gratitude-heart', requirement: userData.practiceHistory.filter(p => p.practice === 'gratitude').length >= 5 },
+                { id: 'badge-meditation-master', requirement: userData.practiceHistory.filter(p => p.practice === 'meditation').length >= 10 }
+            ];
+            
+            badges.forEach(badge => {
+                const element = document.getElementById(badge.id);
+                if (badge.requirement && !userData.badges.includes(badge.id)) {
+                    element.classList.add('earned');
+                    userData.badges.push(badge.id);
+                    localStorage.setItem('devotionMomentsData', JSON.stringify(userData));
+                }
+            });
+        }
+
+        function checkForWeeklyInsight() {
+            if (userData.totalDays >= 7 && userData.totalDays % 7 === 0) {
+                const insights = [
+                    "Your consistent practice is creating a deeper connection with God. Notice how your perspective on daily challenges has shifted.",
+                    "The rhythm of daily devotion is forming new spiritual habits. Your mind is becoming more attuned to God's presence.",
+                    "Your weekly practice shows remarkable dedication. Consider how these moments of peace are influencing your relationships.",
+                    "Consistency in spiritual practice often leads to increased emotional resilience. How has your stress response changed?",
+                    "Your commitment to daily devotion reflects a heart that seeks God. Notice the fruit of the Spirit growing in your life."
+                ];
+                
+                const insight = insights[Math.floor(userData.totalDays / 7) % insights.length];
+                
+                document.getElementById('insightContent').innerHTML = `
+                    <h4>Week ${Math.floor(userData.totalDays / 7)} Reflection</h4>
+                    <p>${insight}</p>
+                    <div style="margin-top: 15px; font-style: italic; color: #667eea;">
+                        "But grow in the grace and knowledge of our Lord and Savior Jesus Christ." — 2 Peter 3:18
+                    </div>
+                `;
+                
+                document.getElementById('weeklyInsight').classList.add('show');
+            }
+        }
+
+        function checkForMilestones() {
+            const milestones = [
+                { days: 3, message: "3 days of faithful practice! You're building a beautiful habit." },
+                { days: 7, message: "One week complete! Your spiritual discipline is taking root." },
+                { days: 14, message: "Two weeks of devotion! God is pleased with your faithfulness." },
+                { days: 30, message: "30 days of practice! You've established a meaningful spiritual rhythm." },
+                { days: 50, message: "50 days! Your commitment to daily devotion is inspiring." },
+                { days: 100, message: "100 days! You've created a lasting spiritual discipline." }
+            ];
+            
+            const milestone = milestones.find(m => m.days === userData.totalDays);
+            if (milestone) {
+                document.getElementById('milestoneText').textContent = milestone.message;
+                document.getElementById('growthMilestone').style.display = 'block';
+                
+                setTimeout(() => {
+                    document.getElementById('growthMilestone').style.display = 'none';
+                }, 10000);
+            }
+        }
+
+        function closeExercise() {
+            document.getElementById('exerciseModal').classList.remove('show');
+            if (exerciseTimer) {
+                clearInterval(exerciseTimer);
+                exerciseTimer = null;
+            }
+            
+            // Remove selection
+            document.querySelectorAll('.practice-card').forEach(card => {
+                card.classList.remove('selected');
+            });
+            currentPractice = null;
+        }
+
+        async function shareProgress() {
+            const shareData = {
+                title: 'Daily Devotion Moments - My Spiritual Journey',
+                text: `I've completed ${userData.totalDays} days of biblical mindfulness practice and have a ${userData.streak}-day streak! Join me in daily devotion.`,
+                url: window.location.href
+            };
+
+            try {
+                if (navigator.share) {
+                    await navigator.share(shareData);
+                } else {
+                    const url = encodeURIComponent(shareData.url);
+                    const text = encodeURIComponent(shareData.text);
+                    window.open(`https://twitter.com/intent/tweet?text=${text}&url=${url}`, '_blank');
+                }
+            } catch (error) {
+                console.log('Error sharing:', error);
+            }
+        }
+
+        function inviteFriend() {
+            const message = `I've been using this beautiful daily devotion app for ${userData.totalDays} days! It's just 2 minutes of biblical mindfulness each day. Want to join me? ${window.location.href}`;
+            
+            if (navigator.share) {
+                navigator.share({
+                    title: 'Daily Devotion Moments',
+                    text: message
+                });
+            } else {
+                navigator.clipboard.writeText(message).then(() => {
+                    alert('Invitation copied to clipboard! Share it with your friends.');
+                });
+            }
+        }
+
+        function toggleDyslexiaFont() {
+            document.body.classList.toggle('dyslexia-friendly');
+            const btn = document.getElementById('dyslexiaBtn');
+            btn.classList.toggle('active');
+            localStorage.setItem('dyslexiaFriendly', document.body.classList.contains('dyslexia-friendly'));
+        }
+
+        function toggleHighContrast() {
+            document.body.classList.toggle('high-contrast');
+            const btn = document.getElementById('contrastBtn');
+            btn.classList.toggle('active');
+            localStorage.setItem('highContrast', document.body.classList.contains('high-contrast'));
+        }
+
+        function increaseTextSize() {
+            const textSizes = ['Normal', 'Large', 'Extra Large'];
+            const classes = ['', 'large-text', 'extra-large-text'];
+            
+            document.body.classList.remove('large-text', 'extra-large-text');
+            textSizeLevel = (textSizeLevel + 1) % 3;
+            
+            if (textSizeLevel > 0) {
+                document.body.classList.add(classes[textSizeLevel]);
+            }
+            
+            document.getElementById('textSizeBtn').textContent = `🔍 Text Size: ${textSizes[textSizeLevel]}`;
+            localStorage.setItem('textSizeLevel', textSizeLevel);
+        }
+
+        function loadAccessibilityPreferences() {
+            if (localStorage.getItem('dyslexiaFriendly') === 'true') {
+                document.body.classList.add('dyslexia-friendly');
+                document.getElementById('dyslexiaBtn').classList.add('active');
+            }
+            
+            if (localStorage.getItem('highContrast') === 'true') {
+                document.body.classList.add('high-contrast');
+                document.getElementById('contrastBtn').classList.add('active');
+            }
+            
+            const savedTextSize = parseInt(localStorage.getItem('textSizeLevel') || '0');
+            textSizeLevel = savedTextSize;
+            const textSizes = ['Normal', 'Large', 'Extra Large'];
+            const classes = ['', 'large-text', 'extra-large-text'];
+            
+            if (textSizeLevel > 0) {
+                document.body.classList.add(classes[textSizeLevel]);
+            }
+            
+            document.getElementById('textSizeBtn').textContent = `🔍 Text Size: ${textSizes[textSizeLevel]}`;
+        }
+
+        // Initialize app when page loads
+        document.addEventListener('DOMContentLoaded', initializeApp);
+
+        // Handle keyboard navigation
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                closeExercise();
+            }
+        });
+    </script>
+</body>
+</html>
